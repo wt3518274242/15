@@ -29,7 +29,7 @@
     "@lexical/utils": "workspace:*",
     "@lexical/yjs": "workspace:*",
     "lexical": "workspace:*",
-    "react-error-boundary": "^6.1.1"
+    "react-error-boundary": "^6.1.2"
   },
   "peerDependencies": {
     "react": ">=17.x",
