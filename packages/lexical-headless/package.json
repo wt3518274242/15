@@ -57,7 +57,7 @@
   },
   "dependencies": {
     "@lexical/internal": "workspace:*",
-    "happy-dom": "^20.9.0",
+    "happy-dom": "^20.10.1",
     "lexical": "workspace:*"
   },
   "files": [
